@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kamen Rider Noctis</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+
+      /* 🌘 Moon Veil Gradient */
+      background: linear-gradient(
+        135deg,
+        #050507 0%,
+        #0A0A0F 30%,
+        #0D1B2A 65%,
+        #1B263B 100%
+      );
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 70% 20%, rgba(0,71,171,0.15), transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 60px;
+      letter-spacing: 5px;
+      color: #0047AB;
+      text-shadow: 0 0 20px #0047AB;
+    }
+
+    p {
+      color: #aaa;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: transparent;
+      border: 2px solid #0047AB;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0047AB;
+      box-shadow: 0 0 20px #0047AB;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hero">
+    <h1>KAMEN RIDER NOCTIS</h1>
+    <p>A thousand years later — this power will awaken again.</p>
+    <button class="btn">ENTER THE WORLD</button>
+  </div>
+</body>
+</html>
